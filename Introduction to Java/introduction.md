@@ -1,5 +1,5 @@
 
-# Introduction to J
+# Introduction to Java
 
 ## 1. What is Java?
 
