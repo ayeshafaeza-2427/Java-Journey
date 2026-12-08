@@ -1,5 +1,5 @@
 
-import java.util.Scanner
+import java.util.Scannerj;
 
 public class EvenOrOdd {
     public static void main(String[] args) {
