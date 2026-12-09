@@ -1,5 +1,5 @@
 
-import java.util.Scanne
+import java.util.Scanner;
 
 public class LargestOfTwo {
     public static void main(String[] args) {
