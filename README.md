@@ -1,9 +1,8 @@
-
 # ☕ Java-Journey
 
 Welcome to my Java Journey!
 
-This repository documents my daily progress in learning Java, starting from the fundamentals and gradually moving towards Object-Oriented Programming, problem-solving, and Data Structures & Algorithms.
+This repository documents my progress in learning Java, starting from the fundamentals and gradually moving towards Object-Oriented Programming, problem-solving, and Data Structures & Algorithms.
 
 ## 🎯 Goals
 
@@ -20,9 +19,9 @@ This repository documents my daily progress in learning Java, starting from the 
 |---|---|---|
 | 00 | Introduction to Java | Completed |
 | 01 | Java Basics | In Progress |
-| 02 | Variables and Data Types | Upcoming |
-| 03 | Operators | Upcoming |
-| 04 | Conditional Statements | Upcoming |
+| 02 | Variables and Data Types | In Progress |
+| 03 | Operators | Completed |
+| 04 | Conditional Statements | In Progress |
 | 05 | Loops | Upcoming |
 | 06 | Patterns | Upcoming |
 | 07 | Arrays | Upcoming |
@@ -38,8 +37,15 @@ This repository documents my daily progress in learning Java, starting from the 
 
 ```text
 Java-Journey/
-├── 0. Introduction to Java/
-├── 1. Java Basics/
+├── Introduction to Java/
+├── Java Basics/
+├── Operators/
+├── ConditionalStatements/
+│   └── StudentGradeCalculator.java
+├── Calculator.java
+├── EvenOrOdd.java
+├── TypeCasting.java
+├── largestOfTwo.java
 └── README.md
 ```
 
@@ -49,11 +55,14 @@ Java-Journey/
 - IDE: Visual Studio Code
 - JDK: Java 25
 
-## 📅 Daily Progress
+## 📅 Learning Progress
 
-| Day | Learning |
+| Topic | Practice |
 |---|---|
-| Day 01 | Introduction to Java and Hello World |
+| Introduction to Java | Hello World |
+| Java Basics | Basic output and type casting |
+| Operators | Arithmetic, relational, logical, assignment, bitwise and ternary operators |
+| Conditional Statements | Student grade calculator |
 
 ## 🌱 My Learning Philosophy
 
