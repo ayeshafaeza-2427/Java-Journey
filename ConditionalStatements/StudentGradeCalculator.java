@@ -3,23 +3,23 @@ import java.util.Scanner;
 public class StudentGradeCalculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        int total = 0;
+        boolean validMarks = true;
 
-        System.out.print("Enter marks for subject 1: ");
-        int mark1 = sc.nextInt();
-        System.out.print("Enter marks for subject 2: ");
-        int mark2 = sc.nextInt();
-        System.out.print("Enter marks for subject 3: ");
-        int mark3 = sc.nextInt();
-        System.out.print("Enter marks for subject 4: ");
-        int mark4 = sc.nextInt();
-        System.out.print("Enter marks for subject 5: ");
-        int mark5 = sc.nextInt();
+        for (int i = 1; i <= 5; i++) {
+            System.out.print("Enter marks for subject " + i + ": ");
+            int marks = sc.nextInt();
 
-        if (!isValid(mark1) || !isValid(mark2) || !isValid(mark3)
-                || !isValid(mark4) || !isValid(mark5)) {
-            System.out.println("Invalid marks. Enter values between 0 and 100.");
-        } else {
-            int total = mark1 + mark2 + mark3 + mark4 + mark5;
+            if (!isValid(marks)) {
+                System.out.println("Invalid marks. Enter a value between 0 and 100.");
+                validMarks = false;
+                break;
+            }
+
+            total += marks;
+        }
+
+        if (validMarks) {
             double average = total / 5.0;
 
             System.out.println("Total marks: " + total + "/500");
