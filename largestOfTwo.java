@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 
 public class LargestOfTwo {
@@ -11,9 +10,11 @@ public class LargestOfTwo {
         System.out.print("Enter second number: ");
         int b = sc.nextInt();
 
-        if (a > b) {
+        int comparison = Integer.compare(a, b);
+
+        if (comparison > 0) {
             System.out.println(a + " is larger");
-        } else if (b > a) {
+        } else if (comparison < 0) {
             System.out.println(b + " is larger");
         } else {
             System.out.println("Both numbers are equal");
