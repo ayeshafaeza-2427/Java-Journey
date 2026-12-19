@@ -17,21 +17,22 @@ This repository documents my progress in learning Java, starting from the fundam
 
 | No. | Topic | Status |
 |---|---|---|
-| 00 | Introduction to Java | Completed |
-| 01 | Java Basics | In Progress |
-| 02 | Variables and Data Types | In Progress |
-| 03 | Operators | Completed |
-| 04 | Conditional Statements | In Progress |
-| 05 | Loops | Upcoming |
-| 06 | Patterns | Upcoming |
-| 07 | Arrays | Upcoming |
-| 08 | Strings | Upcoming |
-| 09 | Methods | Upcoming |
-| 10 | Object-Oriented Programming | Upcoming |
-| 11 | Exception Handling | Upcoming |
-| 12 | Collections Framework | Upcoming |
-| 13 | Data Structures and Algorithms | Upcoming |
-| 14 | Mini Projects | Upcoming |
+| 00 | Introduction to Java | Practiced |
+| 01 | Java Basics | Practiced |
+| 02 | Variables and Data Types | Practiced |
+| 03 | Operators | Practiced |
+| 04 | Conditional Statements | Practiced |
+| 05 | Loops | Practiced |
+| 06 | Patterns | Practiced |
+| 07 | Arrays | Practiced |
+| 08 | Strings | Practiced |
+| 09 | Methods | Practiced |
+| 10 | Object-Oriented Programming | Practiced |
+| 11 | Recursion | Practiced |
+| 12 | Exception Handling | Planned |
+| 13 | Collections Framework | Planned |
+| 14 | Data Structures and Algorithms | Planned |
+| 15 | Mini Projects | Planned |
 
 ## 📁 Repository Structure
 
@@ -42,6 +43,13 @@ Java-Journey/
 ├── Operators/
 ├── ConditionalStatements/
 │   └── StudentGradeCalculator.java
+├── Arrays/
+├── Loops/
+├── Methods/
+├── OOP/
+├── Patterns/
+├── Recursion/
+├── Strings/
 ├── Calculator.java
 ├── EvenOrOdd.java
 ├── TypeCasting.java
@@ -63,6 +71,10 @@ Java-Journey/
 | Java Basics | Basic output and type casting |
 | Operators | Arithmetic, relational, logical, assignment, bitwise and ternary operators |
 | Conditional Statements | Student grade calculator |
+| Loops and Patterns | Iteration and pattern exercises |
+| Arrays and Strings | Array and string practice programs |
+| Methods and OOP | Method and object-oriented exercises |
+| Recursion | Recursive problem-solving exercises |
 
 ## 🌱 My Learning Philosophy
 
