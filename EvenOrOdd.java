@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 
 public class EvenOrOdd {
@@ -6,6 +5,11 @@ public class EvenOrOdd {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter a number: ");
+        if (!sc.hasNextInt()) {
+            System.out.println("Please enter a valid integer.");
+            sc.close();
+            return;
+        }
         int number = sc.nextInt();
 
         if (number % 2 == 0) {
