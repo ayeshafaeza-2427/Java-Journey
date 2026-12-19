@@ -5,12 +5,22 @@ public class Calculator {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter first number: ");
+        if (!sc.hasNextDouble()) {
+            System.out.println("Invalid first number.");
+            sc.close();
+            return;
+        }
         double num1 = sc.nextDouble();
 
         System.out.print("Enter an operator (+, -, *, /, %): ");
         char operator = sc.next().charAt(0);
 
         System.out.print("Enter second number: ");
+        if (!sc.hasNextDouble()) {
+            System.out.println("Invalid second number.");
+            sc.close();
+            return;
+        }
         double num2 = sc.nextDouble();
 
         switch (operator) {
