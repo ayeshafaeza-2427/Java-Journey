@@ -3,8 +3,8 @@ public class BankAccount {
     private double balance;
 
     public BankAccount(String accountHolder, double openingBalance) {
-        if (openingBalance < 0) {
-            throw new IllegalArgumentException("Opening balance cannot be negative.");
+        if (!Double.isFinite(openingBalance) || openingBalance < 0) {
+            throw new IllegalArgumentException("Opening balance must be finite and non-negative.");
         }
         this.accountHolder = accountHolder;
         this.balance = openingBalance;
@@ -19,14 +19,14 @@ public class BankAccount {
     }
 
     public void deposit(double amount) {
-        if (amount <= 0) {
+        if (!Double.isFinite(amount) || amount <= 0) {
             throw new IllegalArgumentException("Deposit must be greater than zero.");
         }
         balance += amount;
     }
 
     public boolean withdraw(double amount) {
-        if (amount <= 0 || amount > balance) {
+        if (!Double.isFinite(amount) || amount <= 0 || amount > balance) {
             return false;
         }
         balance -= amount;
