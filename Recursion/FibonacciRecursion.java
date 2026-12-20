@@ -15,6 +15,7 @@ public class FibonacciRecursion {
 
         if (terms < 1 || terms > 40) {
             System.out.println("Please enter a value between 1 and 40.");
+            scanner.close();
             return;
         }
 
@@ -25,5 +26,6 @@ public class FibonacciRecursion {
             }
         }
         System.out.println();
+        scanner.close();
     }
 }
