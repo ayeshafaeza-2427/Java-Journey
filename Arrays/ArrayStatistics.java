@@ -13,7 +13,7 @@ public class ArrayStatistics {
         }
 
         int[] numbers = new int[size];
-        int sum = 0;
+        long sum = 0;
         int minimum = Integer.MAX_VALUE;
         int maximum = Integer.MIN_VALUE;
 
@@ -25,6 +25,7 @@ public class ArrayStatistics {
             maximum = Math.max(maximum, numbers[i]);
         }
 
+        System.out.println("Array statistics:");
         System.out.println("Sum: " + sum);
         System.out.println("Average: " + (double) sum / size);
         System.out.println("Minimum: " + minimum);
