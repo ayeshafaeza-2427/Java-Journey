@@ -25,5 +25,6 @@ public class PrimeNumberCheck {
         } else {
             System.out.println(number + " is not a prime number.");
         }
+        scanner.close();
     }
 }
