@@ -9,7 +9,9 @@ public class PalindromeChecker {
         String normalized = input.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
         String reversed = new StringBuilder(normalized).reverse().toString();
 
-        if (normalized.equals(reversed)) {
+        if (normalized.isEmpty()) {
+            System.out.println("Enter at least one letter or digit.");
+        } else if (normalized.equals(reversed)) {
             System.out.println("It is a palindrome.");
         } else {
             System.out.println("It is not a palindrome.");
