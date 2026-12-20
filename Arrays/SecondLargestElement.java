@@ -8,6 +8,7 @@ public class SecondLargestElement {
 
         if (size < 2) {
             System.out.println("Enter at least two elements.");
+            scanner.close();
             return;
         }
 
@@ -36,5 +37,6 @@ public class SecondLargestElement {
         } else {
             System.out.println("Second largest element: " + secondLargest);
         }
+        scanner.close();
     }
 }
