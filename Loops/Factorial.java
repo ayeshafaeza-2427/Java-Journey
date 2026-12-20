@@ -9,6 +9,8 @@ public class Factorial {
 
         if (number < 0) {
             System.out.println("Factorial is not defined for negative numbers.");
+        } else if (number > 20) {
+            System.out.println("Enter a value up to 20 to avoid long overflow.");
         } else {
             long factorial = 1;
 
