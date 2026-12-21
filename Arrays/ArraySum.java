@@ -14,7 +14,7 @@ public class ArraySum {
         }
 
         int[] numbers = new int[size];
-        int sum = 0;
+        long sum = 0;
 
         for (int i = 0; i < size; i++) {
             System.out.print("Enter element " + (i + 1) + ": ");
