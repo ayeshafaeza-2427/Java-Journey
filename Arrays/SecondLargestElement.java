@@ -23,7 +23,7 @@ public class SecondLargestElement {
 
         for (int number : numbers) {
             if (largest == null || number > largest) {
-                if (largest != null && number != largest) {
+                if (largest != null) {
                     secondLargest = largest;
                 }
                 largest = number;
