@@ -16,6 +16,8 @@ public class LinearSearch {
             }
         }
 
+        scanner.close();
+
         if (position == -1) {
             System.out.println(target + " was not found.");
         } else {
