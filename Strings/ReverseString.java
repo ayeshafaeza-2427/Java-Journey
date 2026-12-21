@@ -6,9 +6,9 @@ public class ReverseString {
 
         System.out.print("Enter a string: ");
         String input = scanner.nextLine();
-        StringBuilder reversed = new StringBuilder(input);
+        String reversed = new StringBuilder(input).reverse().toString();
 
-        System.out.println("Reversed string: " + reversed.reverse());
+        System.out.println("Reversed string: " + reversed);
         scanner.close();
     }
 }
