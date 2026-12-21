@@ -6,7 +6,14 @@ public class PrimeNumberCheck {
             return false;
         }
 
-        for (int divisor = 2; divisor <= number / divisor; divisor++) {
+        if (number == 2) {
+            return true;
+        }
+        if (number % 2 == 0) {
+            return false;
+        }
+
+        for (int divisor = 3; divisor <= number / divisor; divisor += 2) {
             if (number % divisor == 0) {
                 return false;
             }
