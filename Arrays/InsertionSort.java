@@ -2,6 +2,7 @@ import java.util.Arrays;
 
 public class InsertionSort {
     public static void sort(int[] values) {
+        if (values == null) throw new IllegalArgumentException("Array must not be null");
         for (int i = 1; i < values.length; i++) {
             int key = values[i];
             int j = i - 1;
