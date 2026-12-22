@@ -17,6 +17,12 @@ public class InsertionSort {
     public static void main(String[] args) {
         int[] values = {5, 2, 4, 1, 3};
         sort(values);
-        System.out.println(Arrays.toString(values));
+        System.out.println("Sorted: " + Arrays.toString(values));
+        int[] duplicates = {3, -1, 3, 0};
+        sort(duplicates);
+        System.out.println("Duplicates and negatives: " + Arrays.toString(duplicates));
+        int[] empty = {};
+        sort(empty);
+        System.out.println("Empty array: " + Arrays.toString(empty));
     }
 }
