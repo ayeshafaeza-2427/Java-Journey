@@ -29,7 +29,7 @@ This repository documents my progress in learning Java, starting from the fundam
 | 09 | Methods | Practiced |
 | 10 | Object-Oriented Programming | Practiced |
 | 11 | Recursion | Practiced |
-| 12 | Exception Handling | Planned |
+| 12 | Exception Handling | Practicing |
 | 13 | Collections Framework | Planned |
 | 14 | Data Structures and Algorithms | Planned |
 | 15 | Mini Projects | Planned |
@@ -43,6 +43,7 @@ Java-Journey/
 ├── Operators/
 ├── ConditionalStatements/
 │   └── StudentGradeCalculator.java
+├── ExceptionHandling/
 ├── Arrays/
 ├── Loops/
 ├── Methods/
@@ -75,6 +76,7 @@ Java-Journey/
 | Arrays and Strings | Array and string practice programs |
 | Methods and OOP | Method and object-oriented exercises |
 | Recursion | Recursive problem-solving exercises |
+| Exception Handling | Try-catch, multiple catch blocks, finally, and custom exceptions |
 
 ## 🌱 My Learning Philosophy
 
