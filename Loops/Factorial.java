@@ -5,6 +5,11 @@ public class Factorial {
         Scanner scanner = new Scanner(System.in);
 
         System.out.print("Enter a non-negative integer: ");
+        if (!scanner.hasNextInt()) {
+            System.out.println("Enter a valid integer.");
+            scanner.close();
+            return;
+        }
         int number = scanner.nextInt();
 
         if (number < 0) {
