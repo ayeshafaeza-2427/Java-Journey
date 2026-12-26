@@ -6,7 +6,7 @@ public class PalindromeChecker {
         System.out.print("Enter a word or phrase: ");
         String input = scanner.nextLine();
 
-        String normalized = input.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
+        String normalized = input.replaceAll("[^a-zA-Z0-9]", "").toLowerCase(java.util.Locale.ROOT);
         String reversed = new StringBuilder(normalized).reverse().toString();
 
         if (normalized.isEmpty()) {
