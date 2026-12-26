@@ -5,6 +5,11 @@ public class ArraySum {
         Scanner scanner = new Scanner(System.in);
 
         System.out.print("Enter the number of elements: ");
+        if (!scanner.hasNextInt()) {
+            System.out.println("Enter a valid integer for the array size.");
+            scanner.close();
+            return;
+        }
         int size = scanner.nextInt();
 
         if (size <= 0) {
