@@ -13,7 +13,7 @@ public class SecondLargestElement {
         }
 
         int[] numbers = new int[size];
-        System.out.println("Enter " + size + " elements:");
+        System.out.println("Enter " + size + " integers (duplicates are allowed):");
         for (int i = 0; i < size; i++) {
             numbers[i] = scanner.nextInt();
         }
