@@ -11,7 +11,7 @@ public class SumOfNaturalNumbers {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        System.out.print("Enter a positive integer: ");
+        System.out.print("Enter a non-negative integer: ");
         int number = scanner.nextInt();
 
         if (number < 0) {
