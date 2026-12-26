@@ -21,7 +21,7 @@ public class LinearSearch {
         if (position == -1) {
             System.out.println(target + " was not found.");
         } else {
-            System.out.println(target + " found at index " + position + ".");
+            System.out.println(target + " found at index " + position + " (position " + (position + 1) + ").");
         }
     }
 }
