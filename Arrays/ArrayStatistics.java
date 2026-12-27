@@ -30,6 +30,7 @@ public class ArrayStatistics {
         System.out.println("Average: " + (double) sum / size);
         System.out.println("Minimum: " + minimum);
         System.out.println("Maximum: " + maximum);
+        System.out.println("Range: " + ((long) maximum - minimum));
         scanner.close();
     }
 }
