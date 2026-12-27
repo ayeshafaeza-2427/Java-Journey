@@ -9,6 +9,7 @@ public class PalindromeChecker {
         String normalized = input.replaceAll("[^a-zA-Z0-9]", "").toLowerCase(java.util.Locale.ROOT);
         String reversed = new StringBuilder(normalized).reverse().toString();
 
+        System.out.println("Normalized text: " + normalized);
         if (normalized.isEmpty()) {
             System.out.println("Enter at least one letter or digit.");
         } else if (normalized.equals(reversed)) {
