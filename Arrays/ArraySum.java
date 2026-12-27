@@ -28,6 +28,7 @@ public class ArraySum {
         }
 
         System.out.println("Sum of array elements: " + sum);
+        System.out.println("Average: " + (double) sum / size);
         scanner.close();
     }
 }
