@@ -4,6 +4,11 @@ public class SecondLargestElement {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter array size: ");
+        if (!scanner.hasNextInt()) {
+            System.out.println("Enter a valid integer for the array size.");
+            scanner.close();
+            return;
+        }
         int size = scanner.nextInt();
 
         if (size < 2) {
