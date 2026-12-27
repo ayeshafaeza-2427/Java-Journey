@@ -24,5 +24,8 @@ public class InsertionSort {
         int[] empty = {};
         sort(empty);
         System.out.println("Empty array: " + Arrays.toString(empty));
+        int[] descending = {5, 4, 3, 2, 1};
+        sort(descending);
+        System.out.println("Reverse order input: " + Arrays.toString(descending));
     }
 }
