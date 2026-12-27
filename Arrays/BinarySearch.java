@@ -17,5 +17,7 @@ public class BinarySearch {
         System.out.println("Found at index: " + search(values, 6));
         System.out.println("Missing target: " + search(values, 7));
         System.out.println("Empty array: " + search(new int[0], 3));
+        System.out.println("First element: " + search(values, values[0]));
+        System.out.println("Last element: " + search(values, values[values.length - 1]));
     }
 }
