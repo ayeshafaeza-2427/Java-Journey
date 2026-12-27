@@ -6,6 +6,11 @@ public class LinearSearch {
         int[] numbers = {12, 7, 25, 3, 18, 9};
 
         System.out.print("Enter the number to search: ");
+        if (!scanner.hasNextInt()) {
+            System.out.println("Enter a valid integer.");
+            scanner.close();
+            return;
+        }
         int target = scanner.nextInt();
         int position = -1;
 
