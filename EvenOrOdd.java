@@ -18,6 +18,10 @@ public class EvenOrOdd {
             System.out.println(number + " is Odd");
         }
 
+        if (number == 0) {
+            System.out.println("Zero is an even number.");
+        }
+
         sc.close();
     }
 }
