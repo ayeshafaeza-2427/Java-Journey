@@ -78,6 +78,14 @@ Java-Journey/
 | Recursion | Recursive problem-solving exercises |
 | Exception Handling | Try-catch, multiple catch blocks, finally, and custom exceptions |
 
+## 🧪 Practice Notes
+
+- Calculator: validate operator input and handle zero divisors.
+- Even or odd: check integer input and recognize zero as even.
+- Type casting: compare widening with positive and negative narrowing.
+- Largest of two: handle equal values and invalid integer input.
+- Grade calculator: validate marks before calculating the average.
+
 ## 🌱 My Learning Philosophy
 
 Consistency over perfection. Learning one concept, writing code, solving problems, and improving every day.
