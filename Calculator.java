@@ -13,7 +13,13 @@ public class Calculator {
         double num1 = sc.nextDouble();
 
         System.out.print("Enter an operator (+, -, *, /, %): ");
-        char operator = sc.next().charAt(0);
+        String operatorInput = sc.next();
+        if (operatorInput.length() != 1) {
+            System.out.println("Enter a single operator.");
+            sc.close();
+            return;
+        }
+        char operator = operatorInput.charAt(0);
 
         System.out.print("Enter second number: ");
         if (!sc.hasNextDouble()) {
