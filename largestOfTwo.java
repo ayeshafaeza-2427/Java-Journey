@@ -5,9 +5,19 @@ public class LargestOfTwo {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter first number: ");
+        if (!sc.hasNextInt()) {
+            System.out.println("Please enter a valid integer.");
+            sc.close();
+            return;
+        }
         int a = sc.nextInt();
 
         System.out.print("Enter second number: ");
+        if (!sc.hasNextInt()) {
+            System.out.println("Please enter a valid integer.");
+            sc.close();
+            return;
+        }
         int b = sc.nextInt();
 
         int comparison = Integer.compare(a, b);
