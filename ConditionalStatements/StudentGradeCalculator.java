@@ -8,6 +8,11 @@ public class StudentGradeCalculator {
 
         for (int i = 1; i <= 5; i++) {
             System.out.print("Enter marks for subject " + i + ": ");
+            if (!sc.hasNextInt()) {
+                System.out.println("Please enter integer marks.");
+                validMarks = false;
+                break;
+            }
             int marks = sc.nextInt();
 
             if (!isValid(marks)) {
